@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons - Etape 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Conteneur du tableau -->
+    <div id="table_container">
+        <!-- Formulaire de saisie -->
+        <div id="form_container">
+            <div class="form_group">
+                <label class="form_label" for="form_nom">Nom:</label>
+                <input type="text" id="form_nom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_prenom">Prénom:</label>
+                <input type="text" id="form_prenom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_points">Points:</label>
+                <input type="number" id="form_points" class="form_field"/>
+            </div>
+            <button onclick="doNewData()">Ajouter</button>
+        </div>
+
+        <table id="table_persons">
+            <thead>
+                <tr>
+                    <th class="col_number">N°</th>
+                    <th class="col_text">Nom</th>
+                    <th class="col_text">Prénom</th>
+                    <th class="col_number">Points</th>
+                    <th class="col_chkbox">Select</th>
+                </tr>
+            </thead>
+            <!-- Lignes insérées par JavaScript -->
+            <tbody id="table_body"></tbody>
+        </table>
+
+        <!-- Espace résumé -->
+        <div id="container_summary">
+            <p id="p1">0 ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Total point(s)= 0</p>
+        </div>
+
+        <button onclick="consoleTableau()">Console Tableau</button>
+    </div>
+    <!-- Script externe -->
+    <script src="script.js"></script>
+</body>
+</html>

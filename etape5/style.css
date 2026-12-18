@@ -1,0 +1,80 @@
+/* Conteneur principal : centre le tableau et fixe la police globale */
+#table_container {
+    width: 900px;
+    margin: 40px auto;
+    padding: 15px;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #0c7cba;
+    color: white;
+    padding: 10px;
+    border: 1px solid #0c7cba;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #dddddd;
+}
+
+/* Classes des colonnes */
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 60px;
+}
+
+/* Espace résumé */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    border: 1px solid #dddddd;
+    padding: 0 10px;
+    margin-top: 3px;
+    color: #555555;
+}
+
+#container_summary p {
+    margin: 10px 0;
+}
+
+/* Formulaire de saisie */
+#form_container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.form_label {
+    font-weight: bold;
+}
+
+.form_field {
+    width: 170px;
+    padding: 5px;
+    border: 1px solid #999999;
+}
