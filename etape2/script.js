@@ -39,9 +39,4 @@ function doInsertRowTable(num, nom, prenom, points) {
     table.append(row);
 }
 
-/*
-  Question : après actualisation, les lignes ajoutées disparaissent.
-  Explication : les modifications faites par JavaScript ne touchent que le DOM
-  en mémoire du navigateur. Le fichier index.html n'est pas modifié, donc au
-  rechargement la page est reconstruite à partir du HTML d'origine.
-*/
+
